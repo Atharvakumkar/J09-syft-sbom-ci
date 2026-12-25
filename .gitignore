@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+.venv/
+sbom-cyclonedx.json
+sbom-spdx.json

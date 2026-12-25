@@ -1,0 +1,11 @@
+.git
+.gitignore
+Jenkinsfile
+README.md
+sbom-deny-list.txt
+sbom-cyclonedx.json
+sbom-spdx.json
+__pycache__
+*.pyc
+venv
+.venv

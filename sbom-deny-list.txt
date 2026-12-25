@@ -1,0 +1,6 @@
+# Disallowed OS or Python package names (one per line, case-insensitive).
+# Lines starting with '#' and blank lines are ignored by the CI policy gate.
+telnet
+nmap
+netcat-openbsd
+netcat-traditional
